@@ -16,6 +16,7 @@ import static org.junit.jupiter.api.Assertions.assertEquals;
 class VahSmokeTest extends VahTestBase
 {
    private static final String processvyUrl = "/process/vah";
+   private static final String handlaggningInstanceBaseUrl = "http://rimfrost-k8s-handlaggning:8080";
 
    @Test
    void testVahSmoke() throws Exception
@@ -43,6 +44,7 @@ class VahSmokeTest extends VahTestBase
       assertEquals(handlaggningId, rtfMaskinellRequestMessagePayload.getData().getHandlaggningId());
       assertEquals("d4ab4820-68d9-41e0-abe1-cd8f9865d275", rtfMaskinellRequestMessagePayload.getData().getAktivitetId());
       assertEquals(processvyUrl, rtfMaskinellRequestMessagePayload.getData().getProcessvyUrl());
+      assertEquals(handlaggningInstanceBaseUrl, rtfMaskinellRequestMessagePayload.getData().getHandlaggningInstanceBaseUrl());
 
       responderRtfMaskinell.get(topicTimeout, TimeUnit.SECONDS);
 
@@ -54,6 +56,8 @@ class VahSmokeTest extends VahTestBase
       assertEquals("c58dd666-b3c1-4a30-91b8-76c3495668c6",
             rtfManuellKompletteringRequestMessagePayload.getData().getAktivitetId());
       assertEquals(processvyUrl, rtfManuellKompletteringRequestMessagePayload.getData().getProcessvyUrl());
+      assertEquals(handlaggningInstanceBaseUrl,
+            rtfManuellKompletteringRequestMessagePayload.getData().getHandlaggningInstanceBaseUrl());
 
       responderRtfManuellKomplettering.get(topicTimeout, TimeUnit.SECONDS);
 
@@ -64,6 +68,7 @@ class VahSmokeTest extends VahTestBase
       assertEquals(handlaggningId, rtfManuellRequestMessagePayload.getData().getHandlaggningId());
       assertEquals("c58dd666-b3c1-4a30-91b8-76c3495668c6", rtfManuellRequestMessagePayload.getData().getAktivitetId());
       assertEquals(processvyUrl, rtfManuellRequestMessagePayload.getData().getProcessvyUrl());
+      assertEquals(handlaggningInstanceBaseUrl, rtfManuellRequestMessagePayload.getData().getHandlaggningInstanceBaseUrl());
 
       responderRtfManuell.get(topicTimeout, TimeUnit.SECONDS);
 
@@ -74,6 +79,7 @@ class VahSmokeTest extends VahTestBase
       assertEquals(handlaggningId, bekraftaBeslutRequestMessagePayload.getData().getHandlaggningId());
       assertEquals("8cde2355-aea5-4951-916f-08319b2f1e99", bekraftaBeslutRequestMessagePayload.getData().getAktivitetId());
       assertEquals(processvyUrl, bekraftaBeslutRequestMessagePayload.getData().getProcessvyUrl());
+      assertEquals(handlaggningInstanceBaseUrl, bekraftaBeslutRequestMessagePayload.getData().getHandlaggningInstanceBaseUrl());
 
       responderBekraftaBeslut.get(topicTimeout, TimeUnit.SECONDS);
 
@@ -84,6 +90,7 @@ class VahSmokeTest extends VahTestBase
       assertEquals(handlaggningId, kommuniceringRequestMessagePayload.getData().getHandlaggningId());
       assertEquals("50ad36b9-db3d-41ce-ab88-0c9493e1cdb9", kommuniceringRequestMessagePayload.getData().getAktivitetId());
       assertEquals(processvyUrl, kommuniceringRequestMessagePayload.getData().getProcessvyUrl());
+      assertEquals(handlaggningInstanceBaseUrl, kommuniceringRequestMessagePayload.getData().getHandlaggningInstanceBaseUrl());
 
       responderKommunicering.get(topicTimeout, TimeUnit.SECONDS);
 
