@@ -2,6 +2,12 @@
 
 Changelog of rimfrost-process-vah.
 
+## 1.4.1 (2026-12-04)
+
+### Bug Fixes
+
+-  Bump dependencies ([b22b1](https://github.com/Forsakringskassan/rimfrost-process-vah/commit/b22b1cb2a4ee400) Lars Persson)  
+
 ## 1.4.0 (2026-11-30)
 
 ### Features
