@@ -2,6 +2,15 @@
 
 Changelog of rimfrost-process-vah.
 
+## 1.5.0 (2026-12-29)
+
+### Features
+
+-  lägg till dep-check workflow för interna beroenden ([ceba2](https://github.com/Forsakringskassan/rimfrost-process-vah/commit/ceba222926e52a9) Ulf Slunga)  
+
+### Dependency updates
+
+- update forsakringskassan/.github digest to 28e041c ([4fe94](https://github.com/Forsakringskassan/rimfrost-process-vah/commit/4fe94fb55f19a78) renovate[bot])  
 ## 1.4.1 (2026-12-04)
 
 ### Bug Fixes
